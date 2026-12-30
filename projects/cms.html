@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content management system · Calumbo Kelly</title>
+  <meta name="description" content="A content management system I'm building myself. Coming soon.">
+  <link rel="icon" href="../assets/img/pxArt-export.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>
+    (function () {
+      var l = null;
+      try { l = localStorage.getItem('lang'); } catch (e) {}
+      if (l !== 'en' && l !== 'ja') l = /^ja\b/i.test(navigator.language || '') ? 'ja' : 'en';
+      document.documentElement.lang = l;
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <div class="topbar split">
+      <a class="back" href="../index.html"><span data-lang="en">← Calumbo Kelly</span><span data-lang="ja">← カラムボ・ケリー</span></a>
+      <div class="lang" role="group" aria-label="Language / 言語">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="ja" aria-pressed="false">日本語</button>
+      </div>
+    </div>
+
+    <h1 data-lang="en">Content management system</h1>
+    <h1 data-lang="ja">CMS（コンテンツ管理システム）</h1>
+    <p class="sub" data-lang="en">A content management system I'm building myself.</p>
+    <p class="sub" data-lang="ja">自分で開発中のコンテンツ管理システムです。</p>
+
+    <div class="soon">
+      <p class="big" data-lang="en">Coming soon</p>
+      <p class="big" data-lang="ja">近日公開</p>
+      <p data-lang="en">This project is in the works. Check back soon, or <a href="mailto:calumbo.kelly@gmail.com">get in touch</a>.</p>
+      <p data-lang="ja">現在準備中です。公開までしばらくお待ちいただくか、<a href="mailto:calumbo.kelly@gmail.com">お気軽にご連絡</a>ください。</p>
+    </div>
+
+    <footer>© 2026 Calumbo Kelly</footer>
+  </main>
+  <script src="../assets/js/lang.js"></script>
+</body>
+</html>

@@ -4,105 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calumbo Kelly</title>
-  <meta name="description" content="Calumbo Kelly: project manager for inbound MICE programmes in Japan, solo entrepreneur, and maker of IroIro Kanji.">
+  <meta name="description" content="Calumbo Kelly: international sales for the UK market, MICE and luxury travel to Japan. Project manager, event producer and maker of IroIro Kanji.">
   <meta property="og:title" content="Calumbo Kelly">
-  <meta property="og:description" content="Project manager for inbound MICE programmes in Japan, solo entrepreneur, and maker of IroIro Kanji.">
+  <meta property="og:description" content="International sales for the UK market, MICE and luxury travel to Japan. Project manager, event producer and maker of IroIro Kanji.">
   <link rel="icon" href="assets/img/pxArt-export.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #fbfbf9;
-      --fg: #1d2230;
-      --muted: #5c6373;
-      --line: #e2e3e6;
-      --blue: #2499ea;
-      --orange: #da6817;
-      color-scheme: light;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #14161c;
-        --fg: #eceef2;
-        --muted: #a3a9b6;
-        --line: #2b2f39;
-        --blue: #4cb0f2;
-        --orange: #f08a3e;
-        color-scheme: dark;
-      }
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font: 400 17px/1.65 "Inter", "Noto Sans JP", system-ui, -apple-system, "Segoe UI", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    html[lang="ja"] body { font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif; }
-    main { max-width: 620px; margin: 0 auto; padding: 40px 24px 64px; }
-    a { color: inherit; }
-
-    .topbar { display: flex; justify-content: flex-end; margin-bottom: 48px; }
-    .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
-    .lang button {
-      font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
-      border: 0; background: none; color: var(--muted);
-      border-radius: 999px; padding: 4px 12px;
-    }
-    .lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
-
-    header { display: flex; align-items: center; gap: 20px; margin-bottom: 28px; }
-    .avatar {
-      width: 84px; height: 84px; border-radius: 50%; flex-shrink: 0;
-      background: #eceef2; image-rendering: pixelated; object-fit: cover; object-position: center top;
-    }
-    h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; margin: 0; line-height: 1.2; }
-    .sub { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
-    .sub .dot { color: var(--orange); }
-
-    .lead { font-size: 19px; margin: 0 0 16px; }
-    .lead .hl { color: var(--blue); }
-    p { margin: 0 0 14px; }
-    .aside { color: var(--muted); }
-
-    h2 {
-      font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em;
-      color: var(--muted); margin: 52px 0 8px;
-    }
-    h2 .n { color: var(--orange); margin-right: 8px; }
-    ul { list-style: none; margin: 0; padding: 0; }
-    .list li { border-top: 1px solid var(--line); }
-    .list li:last-child { border-bottom: 1px solid var(--line); }
-    .list a, .list .row {
-      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-      padding: 14px 0; text-decoration: none;
-    }
-    .name { display: block; font-weight: 500; }
-    .desc { display: block; color: var(--muted); font-size: 15px; }
-    .when { color: var(--muted); font-size: 14px; flex-shrink: 0; white-space: nowrap; }
-    .arrow { color: var(--muted); transition: transform .15s ease, color .15s ease; flex-shrink: 0; }
-    .list a:hover .name, .list a:focus-visible .name { color: var(--blue); }
-    .list a:hover .arrow, .list a:focus-visible .arrow { color: var(--blue); transform: translate(2px, -2px); }
-
-    .links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
-    .links a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
-    .links a:hover { color: var(--blue); text-decoration-color: currentColor; }
-    footer { margin-top: 72px; color: var(--muted); font-size: 13px; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
-
-    /* Both languages are in the page; the toggle shows one. */
-    html[lang="en"] [data-lang="ja"], html[lang="ja"] [data-lang="en"] { display: none !important; }
-
-    @media (max-width: 480px) {
-      main { padding: 24px 20px 48px; }
-      .topbar { margin-bottom: 32px; }
-      .avatar { width: 72px; height: 72px; }
-      h2 { margin-top: 44px; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/css/site.css">
   <script>
     // Pick the language before first paint: saved choice, else the browser's.
     (function () {
@@ -127,87 +36,381 @@
       <div>
         <h1 data-lang="en">Calumbo Kelly</h1>
         <h1 data-lang="ja">カラムボ・ケリー</h1>
-        <p class="sub" data-lang="en">Project manager <span class="dot">·</span> solo entrepreneur <span class="dot">·</span> Japan</p>
-        <p class="sub" data-lang="ja">プロジェクトマネージャー <span class="dot">·</span> ひとり起業家 <span class="dot">·</span> 日本</p>
+        <p class="sub" data-lang="en">International sales <span class="dot">·</span> MICE and luxury travel <span class="dot">·</span> Japan</p>
+        <p class="sub" data-lang="ja">海外営業 <span class="dot">·</span> MICE・ラグジュアリー旅行 <span class="dot">·</span> 日本</p>
       </div>
     </header>
 
     <div data-lang="en">
-      <p class="lead">A creative type with a long history of project management, now a solo entrepreneur running <span class="hl">several projects at once</span>. On purpose, mostly.</p>
-      <p>By day I manage inbound MICE programmes in Japan for some of the world's largest tech and finance companies: the meetings, incentive trips and conferences where getting a few hundred people to the right place at the right time is the whole job.</p>
-      <p class="aside">Before that I was a tour guide, which turns out to be excellent training for herding executives.</p>
+      <p class="lead">I sell Japan to the UK, then make it happen: <span class="hl">the proposal, the project and the event</span>. Alongside that I build a few projects of my own. On purpose, mostly.</p>
+      <p>At The J Team, a DMC working across the whole of Japan, I'm the first point of contact for every UK enquiry. I write the proposals and manage the MICE and luxury travel programmes that follow, for travel agencies, event and incentive agencies, companies and conference associations.</p>
+      <p>Before that I hosted heads of state and royalty at Expo 2025 Osaka, advised on luxury tours of Japan, and have been producing my own events since 2011. British-educated, seven years in Japan.</p>
+      <p class="aside">I was also a tour guide, which turns out to be excellent training for herding executives.</p>
     </div>
     <div data-lang="ja">
-      <p class="lead">根っからのクリエイターで、プロジェクトマネジメント歴は長め。いまは<span class="hl">いくつものプロジェクトを同時に回す</span>ひとり起業家です。だいたい、わざとです。</p>
-      <p>本業では、世界有数のテック企業・金融企業向けに、日本でのインバウンドMICEプログラムを手がけています。会議、インセンティブ旅行、カンファレンス。数百人を正しい時間に正しい場所へ届けること、それが仕事のすべてです。</p>
-      <p class="aside">前職はツアーガイド。役員の皆さまを誘導するには、これ以上ない訓練でした。</p>
+      <p class="lead">日本の魅力を英国に売り込み、<span class="hl">提案からプロジェクト管理、イベント運営まで</span>形にするのが仕事です。そのかたわら、自分のプロジェクトもいくつか手がけています。だいたい、わざとです。</p>
+      <p>日本全国で事業を展開するDMC、ザ・ジェイ・チームで、英国からのお問い合わせすべての窓口を担当。旅行会社、イベント・インセンティブ会社、企業、学会・協会向けに、MICEやラグジュアリー旅行の提案書を作成し、プログラムの運営まで手がけています。</p>
+      <p>それ以前は大阪・関西万博で国家元首や王族をアテンドし、日本のラグジュアリーツアーの企画に助言してきました。2011年からは自主イベントもプロデュース。英国で教育を受け、日本在住7年です。</p>
+      <p class="aside">ツアーガイドの経験も。役員の皆さまを誘導するには、これ以上ない訓練でした。</p>
     </div>
 
-    <h2><span class="n">01</span><span data-lang="en">Projects</span><span data-lang="ja">プロジェクト</span></h2>
+    <h2><span class="n">01</span><span data-lang="en">Experience</span><span data-lang="ja">職歴</span></h2>
+    <ul class="list">
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Sales, UK team · The J Team, Tokyo</span>
+            <span class="name" data-lang="ja">営業（UKチーム）· ザ・ジェイ・チーム（東京）</span>
+            <span class="desc" data-lang="en">UK RFPs, proposals, project management and event co-ordination for MICE and luxury travel across Japan</span>
+            <span class="desc" data-lang="ja">日本全国のMICE・ラグジュアリー旅行で、英国RFPの窓口、提案書作成、プロジェクト管理、イベント運営を担当</span>
+          </span>
+          <span class="when" data-lang="en">Feb 2026 – now</span>
+          <span class="when" data-lang="ja">2026年2月〜現在</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Project co-ordinator (freelance) · The J Team, Osaka</span>
+            <span class="name" data-lang="ja">プロジェクトコーディネーター（フリーランス）· ザ・ジェイ・チーム（大阪）</span>
+            <span class="desc" data-lang="en">Large-scale MICE projects with clients, suppliers and stakeholders</span>
+            <span class="desc" data-lang="ja">大規模MICE案件で、顧客・サプライヤー・関係者との調整を担当</span>
+          </span>
+          <span class="when" data-lang="en">Sep – Oct 2025</span>
+          <span class="when" data-lang="ja">2025年9月〜10月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Visitor services manager · Forest of Civilizations, Expo 2025 Osaka</span>
+            <span class="name" data-lang="ja">来場者サービスマネージャー · 大阪・関西万博「文明の森」</span>
+            <span class="desc" data-lang="en">Hosted national delegations, including heads of state and royalty, for Subfossil Oak (Czech Republic)</span>
+            <span class="desc" data-lang="ja">チェコのサブフォッシル・オーク社として、国家元首や王族を含む各国代表団をアテンド</span>
+          </span>
+          <span class="when" data-lang="en">Jul – Oct 2025</span>
+          <span class="when" data-lang="ja">2025年7月〜10月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Freelance tour leader · 2M-KO and others</span>
+            <span class="name" data-lang="ja">フリーランスツアーリーダー · 2M-KOほか</span>
+            <span class="desc" data-lang="en">Bespoke itineraries and private tours of Japan; advised 2M-KO's planners on luxury tours</span>
+            <span class="desc" data-lang="ja">オーダーメイドの旅程作成とプライベートツアー。2M-KOのラグジュアリーツアー企画に助言</span>
+          </span>
+          <span class="when" data-lang="en">Feb – Dec 2025</span>
+          <span class="when" data-lang="ja">2025年2月〜12月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Bilingual visitor guide · UK Pavilion, Expo 2025 Osaka</span>
+            <span class="name" data-lang="ja">バイリンガルガイド · 大阪・関西万博 英国パビリオン</span>
+            <span class="desc" data-lang="en">Pavilion tours in English and Japanese</span>
+            <span class="desc" data-lang="ja">英語と日本語でパビリオンをご案内</span>
+          </span>
+          <span class="when" data-lang="en">Dec 2024 – Jun 2025</span>
+          <span class="when" data-lang="ja">2024年12月〜2025年6月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Event support (internship) · British Chamber of Commerce in Japan</span>
+            <span class="name" data-lang="ja">イベントサポート（インターン）· 在日英国商工会議所</span>
+            <span class="desc" data-lang="en">Events, website content and links between UK and Japanese businesses</span>
+            <span class="desc" data-lang="ja">イベント運営、ウェブサイト更新、日英企業間のネットワークづくり</span>
+          </span>
+          <span class="when" data-lang="en">2024</span>
+          <span class="when" data-lang="ja">2024年</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Assistant language teacher · Aoyama High School, Tokyo (JET Programme)</span>
+            <span class="name" data-lang="ja">外国語指導助手 · 青山高校・東京（JETプログラム）</span>
+            <span class="desc" data-lang="en">Helped four students win places at top UK universities</span>
+            <span class="desc" data-lang="ja">生徒4名の英国難関大学合格をサポート</span>
+          </span>
+          <span class="when" data-lang="en">Aug 2019 – Aug 2024</span>
+          <span class="when" data-lang="ja">2019年8月〜2024年8月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Tour leader and English teacher · English Homestays UK</span>
+            <span class="name" data-lang="ja">ツアーリーダー兼英語講師 · English Homestays UK</span>
+            <span class="desc" data-lang="en">Student tour groups around southern England</span>
+            <span class="desc" data-lang="ja">留学生グループの南イングランド周遊ツアーを引率</span>
+          </span>
+          <span class="when" data-lang="en">Dec 2018 – Aug 2019</span>
+          <span class="when" data-lang="ja">2018年12月〜2019年8月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">High-risk offender caseworker · St Mungo's, Bristol</span>
+            <span class="name" data-lang="ja">ハイリスク対象者ケースワーカー · セント・マンゴーズ（ブリストル）</span>
+            <span class="desc" data-lang="en">Worked with police, probation, social services and prisons; cut reoffending by over 80%</span>
+            <span class="desc" data-lang="ja">警察・保護観察・福祉・刑務所と連携し、再犯率を80%以上削減</span>
+          </span>
+          <span class="when" data-lang="en">2015 – 2018</span>
+          <span class="when" data-lang="ja">2015年〜2018年</span>
+        </div>
+      </li>
+    </ul>
+
+    <h2><span class="n">02</span><span data-lang="en">Past events</span><span data-lang="ja">これまでのイベント</span></h2>
+    <ul class="list">
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Product launch week, Tokyo</span>
+            <span class="name" data-lang="ja">製品発表ウィーク（東京）</span>
+            <span class="desc" data-lang="en">Proposal, project management and co-ordination for a global AI company: 200 guests, on a very short turnaround</span>
+            <span class="desc" data-lang="ja">世界的AI企業の1週間にわたるイベント。200名規模、短期間で提案から運営まで担当</span>
+          </span>
+          <span class="when">2026</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">The Meetings Show, ExCeL London</span>
+            <span class="name" data-lang="ja">The Meetings Show（ロンドン・ExCeL）</span>
+            <span class="desc" data-lang="en">Represented The J Team at its booth and generated new leads</span>
+            <span class="desc" data-lang="ja">ザ・ジェイ・チームのブースで出展し、新規リードを獲得</span>
+          </span>
+          <span class="when" data-lang="en">Jun 2026</span>
+          <span class="when" data-lang="ja">2026年6月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Tree dedication ceremonies, Expo 2025 Osaka</span>
+            <span class="name" data-lang="ja">植樹セレモニー（大阪・関西万博）</span>
+            <span class="desc" data-lang="en">VIP hosting and press events at the Forest of Civilizations</span>
+            <span class="desc" data-lang="ja">「文明の森」でのVIPアテンドとプレスイベント</span>
+          </span>
+          <span class="when">2025</span>
+        </div>
+      </li>
+      <li>
+        <a href="event-page.html">
+          <span>
+            <span class="name" data-lang="en">Expo Staff Night Cruise and Pontoon Party, Osaka</span>
+            <span class="name" data-lang="ja">万博スタッフ ナイトクルーズ＆ポンツーンパーティー（大阪）</span>
+            <span class="desc" data-lang="en">One of a series of Expo staff parties, on Osaka Harbour</span>
+            <span class="desc" data-lang="ja">万博スタッフパーティーのひとつ。大阪港でのクルーズ</span>
+          </span>
+          <span class="when" data-lang="en">20/06/2025</span>
+          <span class="when" data-lang="ja">2025/06/20</span>
+        </a>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Events programme, Pride Business Alliance Japan</span>
+            <span class="name" data-lang="ja">イベントプログラム · Pride Business Alliance Japan</span>
+            <span class="desc" data-lang="en">Volunteer events programme manager for an LGBT chamber of commerce</span>
+            <span class="desc" data-lang="ja">LGBT商工会議所のイベントプログラムマネージャー（ボランティア）</span>
+          </span>
+          <span class="when" data-lang="en">Oct 2024 – now</span>
+          <span class="when" data-lang="ja">2024年10月〜現在</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Bristol Pride and performance art evenings</span>
+            <span class="name" data-lang="ja">ブリストル・プライド、パフォーマンスアートの夕べ</span>
+            <span class="desc" data-lang="en">Independent event producer in the UK and Japan</span>
+            <span class="desc" data-lang="ja">英国と日本でインディペンデントのイベントプロデューサーとして活動</span>
+          </span>
+          <span class="when" data-lang="en">2011 – now</span>
+          <span class="when" data-lang="ja">2011年〜現在</span>
+        </div>
+      </li>
+    </ul>
+
+    <h2><span class="n">03</span><span data-lang="en">Project management clients</span><span data-lang="ja">プロジェクトマネジメントの顧客</span></h2>
+    <ul class="list">
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">A global AI company</span>
+            <span class="name" data-lang="ja">世界的なAI企業</span>
+            <span class="desc" data-lang="en">Week-long Tokyo product launch, 200 guests</span>
+            <span class="desc" data-lang="ja">東京での1週間の製品発表イベント、200名</span>
+          </span>
+          <span class="when" data-lang="en">via The J Team</span>
+          <span class="when" data-lang="ja">ザ・ジェイ・チーム</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">UK agencies, companies and associations</span>
+            <span class="name" data-lang="ja">英国の旅行会社・企業・協会</span>
+            <span class="desc" data-lang="en">Travel agencies, event and incentive agencies, companies and conference associations bringing groups to Japan</span>
+            <span class="desc" data-lang="ja">日本へ団体を送る旅行会社、イベント・インセンティブ会社、企業、学会・協会</span>
+          </span>
+          <span class="when" data-lang="en">via The J Team</span>
+          <span class="when" data-lang="ja">ザ・ジェイ・チーム</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name">Subfossil Oak (Czech Republic)</span>
+            <span class="desc" data-lang="en">VIP delegations and press events at Expo 2025 Osaka</span>
+            <span class="desc" data-lang="ja">大阪・関西万博でのVIP代表団アテンドとプレスイベント</span>
+          </span>
+          <span class="when">2025</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name">2M-KO (Bulgaria)</span>
+            <span class="desc" data-lang="en">Tour leading and luxury tour development for Japan</span>
+            <span class="desc" data-lang="ja">日本ツアーの引率とラグジュアリーツアー開発</span>
+          </span>
+          <span class="when">2025</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name">English Homestays UK</span>
+            <span class="desc" data-lang="en">Travel and tours for international student groups</span>
+            <span class="desc" data-lang="ja">留学生グループの移動とツアーの手配・引率</span>
+          </span>
+          <span class="when">2018 – 2019</span>
+        </div>
+      </li>
+    </ul>
+
+    <h2><span class="n">04</span><span data-lang="en">Things I make</span><span data-lang="ja">自分のプロジェクト</span></h2>
     <ul class="list">
       <li>
         <a href="https://www.iroirokanji.com">
           <span>
             <span class="name">IroIro Kanji</span>
-            <span class="desc" data-lang="en">A card deck for learning all 2,136 jōyō kanji. Founder and maker.</span>
-            <span class="desc" data-lang="ja">常用漢字2,136字すべてを学べるカードデッキ。創業者・制作者。</span>
+            <span class="desc" data-lang="en">Colour-coded kanji cards with mnemonics, for learning the jōyō kanji. Founder and maker.</span>
+            <span class="desc" data-lang="ja">部首を色分けし、覚え方を添えた常用漢字カード。創業者・制作者。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
       <li>
-        <a href="https://www.fruitsinsuitsjapan.org/home-1">
+        <a href="projects/cms.html">
           <span>
-            <span class="name">Fruits in Suits Japan</span>
-            <span class="desc" data-lang="en">Volunteer events manager</span>
-            <span class="desc" data-lang="ja">ボランティアのイベントマネージャー</span>
+            <span class="name"><span data-lang="en">Content management system</span><span data-lang="ja">CMS（コンテンツ管理システム）</span><span class="badge" data-lang="en">Coming soon</span><span class="badge" data-lang="ja">近日公開</span></span>
+            <span class="desc" data-lang="en">A CMS of my own</span>
+            <span class="desc" data-lang="ja">自作のCMS</span>
           </span>
-          <span class="arrow" aria-hidden="true">↗</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="projects/hospitality-database.html">
+          <span>
+            <span class="name"><span data-lang="en">Hospitality database</span><span data-lang="ja">ホスピタリティ・データベース</span><span class="badge" data-lang="en">Coming soon</span><span class="badge" data-lang="ja">近日公開</span></span>
+            <span class="desc" data-lang="en">Hotels, venues and suppliers in one place</span>
+            <span class="desc" data-lang="ja">ホテル、会場、サプライヤーの情報をひとつに</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="projects/japan-global.html">
+          <span>
+            <span class="name"><span data-lang="en">Japan, open to the world</span><span data-lang="ja">日本企業の海外展開・DX支援</span><span class="badge" data-lang="en">Coming soon</span><span class="badge" data-lang="ja">近日公開</span></span>
+            <span class="desc" data-lang="en">Helping Japanese companies go digital and reach overseas markets</span>
+            <span class="desc" data-lang="ja">日本企業のデジタル化と海外市場への進出をサポート</span>
+          </span>
+          <span class="arrow" aria-hidden="true">→</span>
         </a>
       </li>
     </ul>
 
-    <h2><span class="n">02</span><span data-lang="en">So far</span><span data-lang="ja">これまで</span></h2>
+    <h2><span class="n">05</span><span data-lang="en">Education</span><span data-lang="ja">学歴・資格</span></h2>
     <ul class="list">
       <li>
         <div class="row">
           <span>
-            <span class="name" data-lang="en">Project manager, inbound MICE</span>
-            <span class="name" data-lang="ja">インバウンドMICE プロジェクトマネージャー</span>
-            <span class="desc" data-lang="en">Programmes in Japan for global tech and finance companies</span>
-            <span class="desc" data-lang="ja">世界的なテック・金融企業の日本でのプログラム</span>
+            <span class="name" data-lang="en">BA (2:1), Criminology and Applied Psychology</span>
+            <span class="name" data-lang="ja">学士（2:1）犯罪学・応用心理学</span>
+            <span class="desc" data-lang="en">University of Brighton</span>
+            <span class="desc" data-lang="ja">ブライトン大学</span>
           </span>
-          <span class="when" data-lang="en">Now</span>
-          <span class="when" data-lang="ja">現在</span>
+          <span class="when">2009 – 2012</span>
         </div>
       </li>
       <li>
         <div class="row">
           <span>
-            <span class="name" data-lang="en">Private tour guide</span>
-            <span class="name" data-lang="ja">プライベートツアーガイド</span>
-            <span class="desc" data-lang="en">Inbound tours in Osaka, including a criminologist's tour of the city's underworld</span>
-            <span class="desc" data-lang="ja">大阪のインバウンドツアー。犯罪学者が案内する「大阪アンダーワールド」ツアーも</span>
+            <span class="name" data-lang="en">Art and Design Diploma</span>
+            <span class="name" data-lang="ja">アート＆デザイン ディプロマ</span>
+            <span class="desc" data-lang="en">Ravensbourne College</span>
+            <span class="desc" data-lang="ja">レイブンズボーン・カレッジ</span>
           </span>
-          <span class="when" data-lang="en">Before</span>
-          <span class="when" data-lang="ja">以前</span>
+          <span class="when">2008 – 2009</span>
         </div>
       </li>
       <li>
         <div class="row">
           <span>
-            <span class="name" data-lang="en">Events and project management</span>
-            <span class="name" data-lang="ja">イベント・プロジェクトマネジメント</span>
-            <span class="desc" data-lang="en">Tourism, events and community projects, built on a background in criminology and applied psychology</span>
-            <span class="desc" data-lang="ja">観光、イベント、コミュニティ支援。犯罪学と応用心理学がバックグラウンド</span>
+            <span class="name" data-lang="en">4 A-levels</span>
+            <span class="name" data-lang="ja">Aレベル 4科目</span>
+            <span class="desc" data-lang="en">Chichester College</span>
+            <span class="desc" data-lang="ja">チチェスター・カレッジ</span>
           </span>
-          <span class="when" data-lang="en">Throughout</span>
-          <span class="when" data-lang="ja">一貫して</span>
+          <span class="when">2006 – 2008</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Project Management Foundations</span>
+            <span class="name" data-lang="ja">プロジェクトマネジメント基礎</span>
+            <span class="desc">Google</span>
+          </span>
+          <span class="when" data-lang="en">Jul 2024</span>
+          <span class="when" data-lang="ja">2024年7月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">Japanese-Language Proficiency Test N3</span>
+            <span class="name" data-lang="ja">日本語能力試験 N3</span>
+          </span>
+          <span class="when" data-lang="en">Jul 2022</span>
+          <span class="when" data-lang="ja">2022年7月</span>
+        </div>
+      </li>
+      <li>
+        <div class="row">
+          <span>
+            <span class="name" data-lang="en">TEFL certificate</span>
+            <span class="name" data-lang="ja">TEFL資格</span>
+          </span>
+          <span class="when" data-lang="en">Dec 2017</span>
+          <span class="when" data-lang="ja">2017年12月</span>
         </div>
       </li>
     </ul>
 
-    <h2><span class="n">03</span><span data-lang="en">Say hello</span><span data-lang="ja">連絡先</span></h2>
+    <h2><span class="n">06</span><span data-lang="en">Say hello</span><span data-lang="ja">連絡先</span></h2>
     <div class="links">
       <a href="mailto:calumbo.kelly@gmail.com"><span data-lang="en">Email</span><span data-lang="ja">メール</span></a>
       <a href="https://www.linkedin.com/in/calumbo/">LinkedIn</a>
@@ -216,24 +419,6 @@
 
     <footer>© 2026 Calumbo Kelly</footer>
   </main>
-  <script>
-    (function () {
-      var buttons = document.querySelectorAll('[data-set-lang]');
-      function apply(l) {
-        document.documentElement.lang = l;
-        for (var i = 0; i < buttons.length; i++) {
-          buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-set-lang') === l));
-        }
-      }
-      for (var i = 0; i < buttons.length; i++) {
-        buttons[i].addEventListener('click', function () {
-          var l = this.getAttribute('data-set-lang');
-          apply(l);
-          try { localStorage.setItem('lang', l); } catch (e) {}
-        });
-      }
-      apply(document.documentElement.lang === 'ja' ? 'ja' : 'en');
-    })();
-  </script>
+  <script src="assets/js/lang.js"></script>
 </body>
 </html>
